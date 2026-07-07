@@ -1,0 +1,4076 @@
+National Artificial Intelligence (A.I.) Policy, 2025
+
+1
+
+Table of Contents
+Chapter One: Introduction .......................................................................... 4
+1. Background ............................................................................................ 4
+2. Problems, Challenges, and the Need for Policy ...................................... 5
+2.1 Problems and Challenges .................................................................. 5
+2.2 Need for Policy................................................................................. 6
+Chapter Two: Policy Framework ................................................................ 7
+3. Vision ..................................................................................................... 7
+4. Mission................................................................................................... 7
+5. Goals ...................................................................................................... 7
+6. Objectives .............................................................................................. 7
+7. Policies ................................................................................................... 8
+8. Strategies ................................................................................................ 8
+9. Action Policies ....................................................................................... 9
+Chapter Three: Policy Implementation ..................................................... 17
+10. Institutional Arrangements ................................................................. 17
+10.1 AI Regulation Council .................................................................. 17
+10.2 National AI Centre ....................................................................... 18
+10.3 AI Excellence Centre .................................................................... 19
+11. Legal Provisions ................................................................................. 20
+12. Financial Provisions ........................................................................... 20
+13. Policy Coordination and Harmonization ............................................. 21
+14. Risk Identification and Management .................................................. 21
+
+2
+
+15. Monitoring, Evaluation and Policy Review ........................................ 22
+15.1 Monitoring and Evaluation ........................................................... 22
+15.2 Policy Review............................................................................... 22
+16. Policy Implementation Action Plan .................................................... 22
+Schedule-1 ............................................................................................... 24
+
+3
+
+Chapter One: Introduction
+
+1. Background
+Artificial Intelligence (AI) is a computer-based system or machine capable of
+learning, decision-making, problem-solving, and performing tasks autonomously,
+much like human beings. AI has been applied in diverse sectors such as education,
+health, finance, public services, industry, and security. In Nepal, the transformative
+potential of AI can help reduce the digital divide, enhance efficiency in public
+service delivery, improve the quality of education, create employment
+opportunities, foster higher socio-economic development, and contribute to the
+achievement of sustainable development goals.
+In Nepal, significant efforts have been made toward the development, expansion,
+and regulation of information technology through the enactment and
+implementation of the Electronic Transactions Act, 2006 (2063 B.S.), the
+Information and Communication Technology Policy, 2015 (2072 B.S.), the Digital
+Nepal Framework, 2019 (2076 B.S.), the National Science, Technology and
+Innovation Policy, 2019 (2076 B.S.), and the National Cyber Security Policy, 2023
+(2080 B.S.). The Concept Paper on the Use and Practice of Artificial Intelligence
+in Nepal, issued by the Ministry of Communication and Information Technology,
+has also emphasized the need to formulate a National Artificial Intelligence Policy.
+As a result of these past policy initiatives, access to telecommunications services
+has expanded widely, the use of the internet has grown significantly, IT
+infrastructure has been developed, and the sector’s competitive capacity has been
+considerably enhanced.
+Globally, technologies such as machine learning, deep learning, predictive AI, and
+generative AI are being developed and applied across various sectors. In the
+context of Nepal, universities and private organizations have also been engaged in
+teaching, research, development, and application of systems such as chatbots,
+
+4
+
+natural language processing, and machine learning. In this regard, the formulation
+of a National Artificial Intelligence (AI) Policy is necessary for research,
+development, and utilization of AI by ensuring proper data management, building
+digital infrastructure, developing skilled human resources, promoting AI-based
+industries, and creating an ecosystem for safe and responsible use.
+
+2. Problems, Challenges, and the Need for Policy
+2.1 Problems and Challenges
+In the context of Nepal, several challenges exist in the field of Artificial
+Intelligence (AI) like lack of data generation, easy accessibility, and availability;
+the absence of adequate policy, legal, and institutional frameworks for data
+security and privacy. Also, there are insufficient infrastructure, standards, and
+skilled human resources for AI development and use; limited investment and
+regulatory mechanisms for IT industries, research institutions, and startups related
+to AI; as well as biased outcomes and privacy violations resulting from AI
+applications.
+Although research, development, and application of AI are advancing rapidly
+across the world, in Nepal challenges persist in ensuring accountability and
+responsibility for risks arising from AI use, securing the availability of adequate
+datasets for AI development and application, and reducing dependency on external
+resources. Additional challenges include managing the potential reduction of
+existing jobs due to AI adoption and addressing its impacts; ensuring the required
+investment, resources, and infrastructure for AI development and application;
+securing access to advanced technologies; protecting trademarks, patents, and
+intellectual property rights while preventing violations and misuse; and addressing
+issues such as misinformation, deepfakes, and personal biases arising from AI; and
+ensuring the ethical and human-Centered use of AI.
+
+5
+
+2.2 Need for Policy
+The need for this policy arises from the necessity of internalizing the fundamental
+principles of human-Centered and ethical AI, as guided by the United Nations
+Educational, Scientific and Cultural Organization (UNESCO) and fostering the
+development and use of ethical, responsible, and transparent AI systems. Also, this
+policy is required to coordinate with national and international organizations
+related to AI; to produce skilled human resources in information technology; to
+create new employment opportunities through AI-based industries and startup; to
+prioritize AI-related research and development, and its application across diverse
+sectors; and the promotion of innovation to generate new opportunities. This policy
+is also necessary to address risks associated with AI, such as the spread of
+misinformation and deepfakes, job displacement and its social and economic
+consequences, and to establish mechanisms for regulation, identification and
+categorization of risks that can arise from the use of this technology, and its
+mitigation.
+Furthermore, this policy is necessary to promote good governance by integrating
+AI into existing information technology systems in Nepal, to enhance the quality,
+accessibility, and efficiency of public service delivery across all three tiers of
+government in sectors such as agriculture, education, health, industry, finance,
+public services, and security. It is also required to ensure the creation, availability,
+and accessibility of data while maintaining privacy and security, to develop policy
+and structural mechanisms for building a robust data ecosystem, and ultimately to
+achieve comprehensive socio-economic development through the effective
+utilization of Artificial Intelligence.
+
+6
+
+Chapter Two: Policy Framework
+
+3. Vision
+To build a human-Centered, ethical, and prosperous Nepal through Artificial
+Intelligence (AI) technology.
+4. Mission
+To maximize the use of Artificial Intelligence for the socio-economic development
+of the nation.
+5. Goals
+5.1 Increase the contribution of the information technology sector to the Gross
+Domestic Product (GDP) by one percent through the optimal use of AI
+across all socio-economic sectors.
+5.2 Improve Nepal’s position within the top fifty countries in the Global
+Government AI Readiness Index.
+5.3 Produce at least five thousand skilled human resources in the field of AI
+within five years.
+5.4 Establish AI Excellence Centres in all provinces within five years.
+5.5 Achieve AI literacy for the entire population, including students at the basic
+education level.
+6. Objectives
+6.1 To build a sustainable and reliable AI ecosystem.
+6.2 To accelerate the economic growth rate through the optimal use of AI.
+6.3 To enhance the effectiveness of public service delivery through AI
+applications.
+6.4 To strengthen AI governance.
+
+7
+
+7. Policies
+7.1 Legal and institutional frameworks and infrastructures will be developed
+for the AI ecosystem. (Objective 6.1)
+7.2 Human resources will be developed by prioritizing study and research in
+the sector of AI. (Objective 6.1)
+7.3 Production and productivity will be increased through the application of AI
+in overall agriculture, industry, and the service sector. (Objective 6.2)
+7.4 AI-based industries will be developed through promotion of innovation and
+entrepreneurship. (Objective 6.2)
+7.5 Public service delivery will be made automated, efficient, and cost-effective
+through the use of AI. (Objective 6.3)
+7.6 AI will be used for the benefit of humanity, while mitigating its potential
+adverse impacts. (Objective 6.4)
+8. Strategies
+Related to Policy 7.1 (Legal and institutional frameworks and infrastructures
+will be developed for the AI ecosystem)
+8.1 Formulate laws and guidelines for effective management of AI.
+8.2 Establish specialized structures for the operation, regulation, and promotion
+of AI.
+8.3 Develop advanced, high-capacity infrastructures related to AI.
+Related to Policy 7.2 (Human resources will be developed by prioritizing
+study and research in the sector of AI)
+8.4 Enhance the capacity of stakeholders across all three tiers of government to
+ensure proper use of AI.
+8.5 Produce and develop skilled AI professionals through universities and
+educational institutions.
+
+8
+
+8.6 Place special emphasis on research and development in the field of AI.
+Related to Policy 7.3 (Production and productivity will be increased through
+the application of AI in overall agriculture, industry, and the service sector)
+8.7 Maximize AI use to enhance productivity and quality in sectors such as
+agriculture, education, health, industry, tourism, energy, and transport,
+thereby increasing Gross Domestic Product.
+Related to Policy 7.4 (AI-based industries will be developed through
+promotion of innovation and entrepreneurship)
+8.8 Promote innovation, entrepreneurship development, and investment for the
+growth of AI industry.
+Related to Policy 7.5 (Public service delivery will be made automated,
+efficient, and cost-effective through the use of AI)
+8.9 Automate public services through AI, reducing cost and time while
+enhancing citizen satisfaction.
+Related to Policy 7.6 (AI will be used for the benefit of humanity, while
+mitigating its potential adverse impacts)
+8.10 Develop a risk management and AI governance framework in line with
+globally recognized standards.
+8.11 Coordinate and collaborate at national and international levels, with
+necessary regulations, for the ethical and secure use of AI.
+9. Action Policies
+Related to Strategy 8.1 (Formulate laws and standards for effective
+management of AI)
+9.1 Enact laws on data security to safeguard ownership, exchange, privacy, and
+security assurance of personal and institutional data used in AI.
+
+9
+
+9.2 Formulate AI-related laws to assess potential risks arising from AI
+development and use, and to ensure its responsible and accountable usage.
+9.3 Review and amend existing sectoral laws and directives to make them AIcompatible.
+9.4 Develop standards for data, algorithms, and technologies, ensuring
+alignment with ethical values in the development and use of AI.
+9.5 Undertake benchmarking, standardization, and certification of AI systems
+developed and used in Nepal to ensure quality, safety, and reliability, and
+develop a National AI Index.
+9.6 Develop standards to manage challenges such as intellectual property
+misuse, cybersecurity risks, and the spread of misinformation or
+disinformation through AI.
+Related to Strategy 8.2 (Establish specialized structures for the operation,
+regulation, and promotion of AI)
+9.7 Establish an AI Regulatory Council to provide guidance on AI research,
+development, and application in line with international principles and
+practices.
+9.8 Establish a National AI Centre to ensure effective implementation of AIrelated policies and laws.
+9.9 Set up AI Excellence Centres in universities, research institutions, and
+educational institutions for AI studies, research, and development.
+9.10 Create a Regulatory Sandbox for the safe development and testing of AI
+systems.
+9.11 Enhance the capacity of existing institutions to address challenges such as
+privacy, ethics, human rights, and cybersecurity risks arising from use of
+AI.
+
+10
+
+Related to Strategy 8.3 (Develop advanced, high-capacity infrastructures
+related to AI)
+9.12 Improve existing information and communication technology (ICT)
+infrastructure to make it AI-friendly.
+9.13 Make provision for infrastructures required for AI development and
+application, including Data Centre, Cloud Infrastructure, high-performance
+computing, reliable electricity supply and high-speed internet.
+9.14 Conduct feasibility study on establishing industries to produce AI hardware
+domestically within Nepal.
+9.15 Adopt the concept of public-private partnership with procedural
+simplification and incentives for investments in digital infrastructure
+required for AI development and use.
+9.16 Establish and operate Data Centre in Nepal’s High Mountainous and
+Himalayan regions utilizing green infrastructure.
+Related to Strategy 8.4 (Enhance stakeholder capacity across all three tiers of
+government for effective AI use)
+9.17 Conduct AI literacy, awareness, and orientation programs through federal
+and provincial government, and local levels.
+9.18 Conduct skill-based training, capacity-building, and awareness programs to
+ensure equal access and participation of children, senior citizens, minorities,
+persons with disabilities, and other marginalized communities in AI
+development and use.
+9.19 Conduct skill-based training programs for policymakers, employees, and
+professionals in the public and private sectors through the National AI
+Centre, AI Excellence Centres, training Centres, and relevant organizations
+working in this field.
+
+11
+
+Related to Strategy 8.5 (Produce and develop skilled AI professionals through
+universities and educational institutions)
+9.20 Integrate AI-related subjects into the curricula of schools, universities, and
+other educational institutions.
+9.21 Run AI-related academic programs in higher education to develop skilled
+human resources.
+9.22 Conduct certification programs to develop professional human resources
+required for AI.
+9.23 Conduct reskilling programs at federal, provincial, and local levels to
+mitigate the impacts of potential job reductions caused by AI.
+9.24 Conduct upskilling programs to enhance AI-related skills of human
+resources working in the information technology sector.
+Related to Strategy 8.6 (Place special emphasis on research and development
+in the field of AI)
+9.25 Operate programs on AI studies, research, training, and capacity-building
+through federal and provincial AI Excellence Centre.
+9.26 Establish AI Incubation Hub to encourage and facilitate startups and
+innovative enterprises.
+9.27 Manage scholarship and internship to university students to enhance
+practical knowledge of AI.
+9.28 Implement Brain Gain Program to Nepali citizens residing abroad to utilize
+their AI-related knowledge in Nepal.
+Related to Strategy 8.7 (Maximize AI use to enhance productivity and quality
+in sectors such as agriculture, education, health, industry, tourism, energy,
+and transport, thereby increasing Gross Domestic Product)
+9.29 Implement programs such as agricultural production forecasting, market
+prediction, soil condition monitoring, pest and disease prediction, data12
+
+driven farming system, crop and disease monitoring, smart irrigation and
+pesticide use, livestock health monitoring, and e-markets to modernize and
+commercialize agriculture.
+9.30 Reduce learning inequality through the application of natural language
+processing (NLP), personalized learning, and adaptive learning.
+9.31 Enhance the accessibility and quality of healthcare services through AI
+applications in areas like diagnostic imaging, early disease detection, and
+genomic analysis.
+9.32 Increase the use of AI-based technologies such as smart grid, smart
+switching, and smart meter in energy production, transmission, and
+distribution.
+9.33 Improve road safety and reduce cost and time through application of AI in
+areas like traffic management, parking management, traffic surveillance,
+public transport, and logistics.
+9.34 Promote Nepal’s tourism through AI-based destination selection, virtual
+tour guide, 3D modeling and enhanced tourist safety.
+9.35 Enhance the efficiency, productivity and effectiveness of the financial
+sector through the use of AI in areas like promotion of institutional
+governance of banks and financial institutions, control of financial crimes
+and prevention of money laundering.
+9.36 Improve production, productivity, and quality in the industrial sector
+through application of modern technologies like AI automation, automated
+system and Industry 4.0.
+9.37 Maximize usage of AI in environmental and natural resource conservation,
+hydrological and meteorological forecasting, management of disasters like
+earthquakes, floods, landslides, wildfires etc. and control of pollution.
+
+13
+
+Related to Strategy 8.8 (Promote innovation, entrepreneurship development,
+and investment for the growth of AI industry)
+9.38 Prepare a list of priority AI projects beneficial to both government and the
+private sector.
+9.39 Attract domestic and foreign investment into priority AI projects through
+government, private sector, and public-private partnership models.
+9.40 Provide monetary and non-monetary benefits and incentives to startups to
+foster innovation and entrepreneurship.
+9.41 Prioritize domestic industries and businesses to ensure data ownership and
+self-reliance.
+9.42 Arrange seed capital in collaboration with private and public institutions to
+promote AI entrepreneurship
+9.43 Utilize financial instruments such as venture capital and crowdfunding to
+promote AI-related startups.
+9.44 Arrange joint investment from government and private sectors to implement
+large- scale AI projects.
+9.45 Facilitate the international market expansion of Nepali AI products through
+diplomatic channels.
+9.46 Leverage the AI related knowledge, skills, and capital of the Nepali diaspora
+and Non-Resident Nepalis (NRNs).
+Related to Strategy 8.9 (Automate public services through AI, reducing costs
+and time while enhancing citizen satisfaction)
+9.47 Maximize AI use at federal, provincial, and local levels to make public
+service delivery efficient, cost-effective, and automated, thereby improving
+service quality and citizen satisfaction.
+9.48 Maximize AI use to make public policy, planning, budgeting,
+implementation, monitoring, and evaluation evidence-based.
+14
+
+9.49 Use AI to enhance easier access to public service delivery for women,
+children, senior citizens, marginalized communities, minorities, and
+persons with disabilities.
+9.50 Expand AI use in citizen security, crime investigation and surveillance, and
+emergency response.
+9.51 Maximize AI use for the effective implementation of the Digital Nepal
+Framework.
+9.52 Apply AI to enhance the effectiveness of services delivered through the
+Nagarik App.
+Related to Strategy 8.10 (Develop a risk management and AI governance
+framework in line with globally recognized standards)
+9.53 Prepare and implement an AI governance framework to classify AI systems
+based on risk and mitigate risks accordingly.
+9.54 Ensure classification of data used in AI, sectoral data collection, dataset
+creation and make provision of secure and easy access to data storage.
+9.55 Promote open data exchange and interoperability.
+9.56 Establish an AI-focused open data portal to provide quality datasets in
+sectors such as agriculture, education, health, industry, and tourism, thereby
+promoting development and innovation.
+9.57 Maintain access and control of relevant authorities over sensitive data
+required for AI research and development.
+9.58 Ensure necessary measures for data security and privacy in AI systems.
+9.59 Coordinate and collaborate with AI stakeholders to protect trademarks,
+patents, and intellectual property during AI usage/application.
+9.60 Adopt preventive and control measures to mitigate negative impacts caused
+by misinformation, deepfakes, and personal biases through AI.
+
+15
+
+9.61 Emphasize the use of local languages in AI system development.
+Related to Strategy 8.11 (Coordinate and collaborate at national and
+international levels, with necessary regulations, for the ethical and secure use
+of AI)
+9.62 Conduct various programs and projects in collaboration with national and
+international organizations related to AI.
+9.63 Operate AI-related studies, research, and development activities in
+partnership with universities, educational institutions, and national and
+international organizations.
+9.64 Collaborate with and engage in participation and affiliation with national,
+regional, and international organizations working in AI to mitigate risks
+arising from AI usage.
+9.65 Work on data availability from international service providers.
+9.66 Collaborate for sharing and exchange of AI technology development,
+expansion, and usage at national and international levels.
+
+16
+
+Chapter Three: Policy Implementation
+
+10. Institutional Arrangements
+For the implementation of the National AI Policy, the following institutional
+arrangements shall be made:
+10.1 AI Regulation Council
+To provide overall guidance, develop standards, and regulate the development and
+use of AI, an AI Regulation Council shall be formed as follows:
+(a) Minister,
+
+Ministry
+
+of
+
+Communication
+
+and – Chairperson
+
+Information Technology
+(b) Secretary, Office of the Prime Minister and Council – Member
+of Ministers
+(c) Secretary,
+
+Ministry
+
+of
+
+Communication
+
+and – Member
+
+Information Technology
+– Member
+
+(d) Secretary, Ministry of Finance
+
+(e) Secretary (technical), Ministry of Education, Science – Member
+and Technology
+(f) Chairperson, Nepal Telecommunications Authority
+
+– Member
+
+(g) Chief Executive Officer, E-Governance Board
+
+– Member
+
+(h) Three subject-matter experts from the private sector – Member
+and universities (including at least one woman)
+–Member
+
+(i) Chief, National AI Centre
+
+Secretary
+
+17
+
+The AI Regulation Council shall meet at least twice a year. The AI Regulation
+Council may invite officials or employees in its meeting as required. The tenure of
+members under Section 10.1 (h) shall be three years from the date of appointment.
+The National AI Centre shall serve as the Secretariat of the AI Regulation Council.
+10.1.1 Functions, Duties and Powers of the AI Regulation Council
+(a)
+
+Provide guidance focusing on fairness, transparency, accountability,
+protection of intellectual property, and protection of human rights in AI
+development and use, and approve related standards.
+
+(b)
+
+Recommend to the Government of Nepal to align relevant national laws
+and standards with international treaties and norms.
+
+(c)
+
+Facilitate necessary coordination and collaboration among federal,
+provincial and local levels, and other relevant agencies on AI
+development and use.
+
+(d)
+
+Test and ensure compliance with approved AI policies, laws, and
+standards.
+
+(e)
+
+Provide necessary guidance for effective policy implementation.
+
+(f)
+
+Perform other necessary tasks.
+
+10.2 National AI Centre
+A National AI Centre shall be established under the Ministry of Communication
+and Information Technology to promote, encourage, facilitate, and regulate the
+study, research, development, and application of AI.
+10.2.1 Functions, Duties and Powers of the National AI Centre
+(a)
+
+Promote, encourage, and regulate the study, research, development, and
+application of AI.
+
+(b)
+
+Act as the focal point for coordination and cooperation on AI-related
+matters at the international level.
+
+18
+
+(c)
+
+Coordinate, facilitate, monitor, and evaluate AI-related programs and
+activities conducted by federal, provincial, and local levels for the
+development and use of AI.
+
+(d)
+
+Coordinate and collaborate with universities, public and private sectors,
+and national and international institutions on the AI-related matters as
+required.
+
+(e)
+
+Conduct awareness, training, and capacity-building program on AI.
+
+(f)
+
+Set quality and standards for AI-related products and services.
+
+(g)
+
+Develop the National AI Index system and publish it periodically.
+
+(h)
+
+Develop and operationalize a National AI Portal to disseminate AI-related
+information through a one-door system.
+
+(i)
+
+Publish periodic reports on the status of development and application of
+AI.
+
+(j)
+
+Identify potential AI-related risks, develop frameworks for risk mitigation
+and implement them.
+
+(k)
+
+Mobilize skilled human resources related to AI and undertake other
+necessary tasks for the development of this sector.
+
+(l)
+
+Function as the Secretariat of the AI Regulation Council.
+
+10.3 AI Excellence Centre
+AI Excellence Centres shall be established at federal, provincial, and local levels,
+as well as in universities, AI related research institutions, and educational
+institutions to promote AI study, research, development, and application.
+10.3.1 Functions, Duties and Powers of AI Excellence Centre
+(a)
+
+Conduct research and development in AI technology sector.
+
+(b)
+
+Organize training and workshops to develop AI skills for students and
+researchers.
+
+19
+
+(c)
+
+Manage data used in AI research and development, prioritizing data
+privacy, ethics, and transparency.
+
+(d)
+
+Provide necessary suggestions and recommendations to the National AI
+Centre for policy formulation.
+
+(e)
+
+Provide suggestions to the National AI Centre to ensure quality and
+security in AI technology.
+
+(f)
+
+Support the capacity development of local researchers and institutions.
+
+(g)
+
+Do necessary facilitation and coordination in the use of AI technologies
+in agriculture, education, health, finance, tourism, transportation, energy,
+public service, and security.
+
+(h)
+
+Collaborate with national and international research institutions under the
+coordination of the National AI Centre.
+
+11. Legal Provisions
+The Government of Nepal shall make necessary legal arrangements for the
+implementation of this policy. This policy shall serve as a basic guideline while
+formulating sectoral directives, procedures, and guidelines related to AI. This
+policy shall act as a guiding policy for provinces and local levels. The respective
+provinces and local levels may customize and adapt the policy based on their
+geographical, economic, social, cultural, and technical context.
+
+12. Financial Provisions
+For the implementation of this policy, necessary plans, programs, budgets, and
+human resources shall be ensured through the relevant ministries and agencies of
+the Government of Nepal. The federal, provincial, and local levels shall prioritize
+and implement AI development objectives and policies specified in this policy
+through their annual budgets and programs.
+20
+
+Additionally, resources shall be mobilized and utilized through coordination and
+partnership with national and international non-governmental organizations, the
+private sector, universities, and development partners for implementing AI
+development programs reflected in this policy.
+
+13. Policy Coordination and Harmonization
+The Ministry of Communication and Information Technology shall play the
+leading role in implementing this policy. The responsibility of effectively
+implementing sectoral strategies and action policies shall rest with the respective
+ministries, commissions, agencies, provinces, and local levels.
+Given the significant role of all three levels of government, the private sector,
+community organizations, development partners, and both domestic and foreign
+universities, coordination, cooperation, and partnerships shall be ensured among
+all stakeholders. Cross-agency coordination shall be maintained to ensure
+coherence among sectoral policies, plans, annual budgets, and programs.
+
+14. Risk Identification and Management
+The implementation of this policy may be affected by inconsistencies among plans,
+budgets, and programs; lack of sufficient resources, capacity, change management
+skills, policy, structural and operational coordination. Also, there is a risk of weak
+meaningful participation of governments at all levels and other stakeholders.
+Ineffective implementation of AI-related programs by ministries and agencies may
+hinder the achievement of policy objectives. Limited financial resources and data
+availability may obstruct AI development, while challenges may also arise in
+developing AI infrastructure and producing and managing skilled human
+resources.
+
+21
+
+To manage the aforementioned risks, the National AI Centre, under the guidance
+of the AI Regulation Council, shall assess existing and potential risks, prepare
+action plans, and implement them accordingly.
+
+15. Monitoring, Evaluation and Policy Review
+15.1 Monitoring and Evaluation
+The primary responsibility for monitoring and evaluating whether the goals and
+objectives set by the National AI Policy have been achieved shall rest with the
+Ministry of Communication and Information Technology. Additionally, relevant
+federal agencies, provincial ministries, and local levels shall also monitor and
+evaluate the policy implementation. The Office of the Prime Minister and Council
+of Ministers, the National Planning Commission, the AI Regulation Council, the
+National AI Centre, and the Nepal Telecommunications Authority may also
+monitor and evaluate the status of policy implementation.
+15.2 Policy Review
+The Ministry of Communication and Information Technology shall review the
+implementation of this policy annually. Concrete standards for monitoring and
+evaluation of different aspects of policy implementation shall be developed and
+policy effectiveness shall be assessed, and the policy shall be reviewed every two
+years.
+
+16. Policy Implementation Action Plan
+For the implementation of this policy, out of the action policies included in this
+policy, action policies that can be executed through regular budget shall be
+incorporated into the annual programs and budget of all relevant agencies at the
+three levels of government according to their respective work divisions and
+jurisdictions. Public sector-related tasks mentioned in the policy shall be executed
+
+22
+
+by the public sector, private sector-related tasks by the private sector, and tasks
+requiring public-private partnership shall be jointly implemented. The Ministry of
+Communication and Information Technology shall, as per the action plan in
+Schedule-1, implement its own tasks and coordinate those to be undertaken by
+other agencies for effective implementation of this policy. To achieve the policy’s
+goals and objectives, policy implementation shall be aligned with Nepal’s
+Constitution, Periodic Plans, Sustainable Development Goals, and relevant
+sectoral policies, strategies, and action plans.
+In case of any ambiguities, obstacles, or hindrances in policy implementation, the
+Ministry of Communication and Information Technology shall interpret and
+resolve them.
+
+23
+
+Schedule-1
+Policy Implementation Action Plan
+S.N.
+
+1
+
+Policies and Activities
+
+Responsible
+
+Supporting
+
+Agency
+
+Agency
+
+Enact laws on data security Ministry of
+
+Office of the
+
+Timeline
+
+2 years
+
+Expected
+
+Monitoring
+
+Outcome
+
+Indicators
+
+Necessary laws Number of data
+
+to safeguard ownership,
+
+Communication Prime Minister
+
+exchange, privacy and
+
+s and
+
+and Council of
+
+laws; AI
+
+security assurance of
+
+Information
+
+Ministers,
+
+development,
+
+personal and institutional
+
+Technology,
+
+Ministry of
+
+use and
+
+data used in AI, and review National AI
+
+Finance,
+
+regulation
+
+and amend laws to make
+
+Centre, E-
+
+Ministry of
+
+laws; number
+
+them AI-compatible.
+
+Governance
+
+Law, Justice
+
+of amended
+
+Board
+
+and
+
+laws
+
+Parliamentary
+Affairs, sectoral
+ministries
+
+24
+
+enacted
+
+protection
+
+2
+
+Develop guidelines related Ministry of
+to data, algorithms, and
+
+E-Governance
+
+1 year
+
+Communication Board, Nepal
+
+Guidelines for
+
+Number of
+
+AI data,
+
+Guidelines
+
+technology by considering s and
+
+Bureau of
+
+algorithms and
+
+ethical values in
+
+Information
+
+Standards and
+
+technology
+
+development and use of
+
+Technology, AI Metrology
+
+AI.
+
+Regulation
+
+developed
+
+Council,
+National AI
+Centre
+3
+
+Benchmark, standardize,
+
+Ministry of
+
+and certify AI systems
+
+AI Regulation
+
+National AI
+
+National AI
+
+Communication Council, E-
+
+Index
+
+Index; Number
+
+developed and used in
+
+s and
+
+Governance
+
+developed
+
+of benchmarks
+
+Nepal and develop
+
+Information
+
+Board, Nepal
+
+National AI Index.
+
+Technology,
+
+Bureau of
+
+National AI
+
+Standards and
+
+Centre
+
+Metrology
+
+25
+
+Continuous
+
+and standards
+
+4
+
+Develop standards to
+
+Ministry of
+
+Ministry of
+
+manage challenges like
+
+Communication Industry,
+
+intellectual property
+
+s and
+
+Commerce and
+
+misuse, cybersecurity
+
+Information
+
+Supplies,
+
+risks, and dissemination of Technology,
+
+Ministry of
+
+misinformation or
+
+Home Affairs,
+
+National AI
+
+disinformation through AI. Centre
+
+Continuous
+
+Standards
+
+Number of
+
+developed
+
+standards
+
+AI Regulation
+
+AI Regulation
+
+AI Regulation
+Council, EGovernance
+Board
+
+5
+
+Establish AI Regulation
+
+Ministry of
+
+Office of the
+
+Council, National AI
+
+Communication Prime Minister
+
+Council
+
+Council
+
+Centre, and National AI
+
+s and
+
+and Council of
+
+formed;
+
+established;
+
+Excellence Centres.
+
+Information
+
+Ministers,
+
+National AI
+
+National AI
+
+Technology
+
+Ministry of
+
+Centre
+
+Centre
+
+Finance,
+
+established; AI
+
+established;
+
+Ministry of
+
+Excellence
+
+Number of AI
+
+Federal Affairs
+26
+
+3 months
+
+and General
+
+Centres
+
+Excellence
+
+Administration,
+
+established
+
+Centres
+
+Provision for
+
+Number of
+
+Universities,
+University
+Grants
+Commission
+6
+
+Make a provision for a
+
+Ministry of
+
+AI Regulation
+
+Continuous
+
+Regulatory Sandbox.
+
+Communication Council, E-
+
+Regulatory
+
+regulatory
+
+s and
+
+Governance
+
+Sandbox made
+
+sandboxes
+
+Information
+
+Board, sectoral
+
+Technology,
+
+ministries
+
+Capacity of
+
+Number of
+programs
+
+National AI
+Centre
+7
+
+Enhance the capacity of
+
+Sectoral
+
+Ministry of
+
+existing institutions to
+
+Ministries,
+
+Communication
+
+existing
+
+address challenges such as National AI
+
+s and
+
+institutions
+
+privacy, ethics, human
+
+Information
+
+enhanced
+
+Centre
+
+27
+
+Continuous
+
+8
+
+rights, and cybersecurity
+
+Technology, AI
+
+risks arising from use of
+
+Regulation
+
+AI.
+
+Council
+
+Improve existing ICT
+
+Ministry of
+
+Infrastructure to make it
+AI-friendly.
+
+AI Regulation
+
+Continuous
+
+AI-friendly
+
+AI-friendly
+
+Communication Council,
+
+ICT
+
+ICT
+
+s and
+
+Ministry of
+
+Infrastructure
+
+Infrastructure
+
+Information
+
+Finance,
+
+developed
+
+Technology,
+
+Department of
+
+National AI
+
+Information
+
+Centre
+
+Technology,
+private sector
+
+9
+
+Make provision for
+
+Ministry of
+
+Infrastructure required for
+AI development and
+
+Infrastructure
+
+Number and
+
+Communication internet, data
+
+for research,
+
+capacity of AI
+
+s and
+
+Centre, and
+
+development,
+
+Infrastructure
+
+application, including Data Information
+
+cloud service
+
+and use of AI
+
+Centre, Infrastructure,
+
+providers
+
+shall have been
+
+Technology,
+
+Telecom,
+
+Cloud Infrastructure, High- National AI
+
+Continuous
+
+provisioned
+
+28
+
+Performance Computing,
+
+Centre,
+
+reliable electricity, and
+
+Department of
+
+High-Speed Internet.
+
+Information
+Technology,
+Nepal
+Telecommunica
+tions Authority,
+Nepal
+Electricity
+Authority
+
+10
+
+Conduct feasibility study
+
+Ministry of
+
+National AI
+
+on establishing industries
+
+Communication Centre
+
+study for
+
+to produce AI hardware
+
+s and
+
+establishment
+
+domestically in Nepal.
+
+Information
+
+of industries
+
+Technology,
+
+conducted
+
+Ministry of
+Industry,
+
+29
+
+1 year
+
+Feasibility
+
+Study report
+
+Commerce and
+Supplies
+11
+
+Adopt the concept of
+
+Ministry of
+
+public-private partnership
+
+Ministry of
+
+Procedural
+
+Number of
+
+Communication Finance,
+
+simplification
+
+investments
+
+with procedural
+
+s and
+
+Ministry of
+
+for investment
+
+simplification and
+
+Information
+
+Industry,
+
+along with
+
+incentives for investments
+
+Technology,
+
+Commerce and
+
+Public-private
+
+in digital Infrastructure
+
+Ministry of
+
+Supplies,
+
+partnership
+
+required for AI
+
+Industry,
+
+Investment
+
+approach
+
+development and use.
+
+Commerce and
+
+Board Nepal,
+
+adopted with
+
+Supplies,
+
+Nepal
+
+incentives.
+
+National AI
+
+Telecommunica
+
+Centre
+
+tions Authority,
+Nepal
+Electricity
+Authority, AI
+Regulation
+Council
+
+30
+
+Continuous
+
+12
+
+Establish and operate Data Ministry of
+
+Investment
+
+Data Centre
+
+Number of
+
+established
+
+Data Centres
+
+Literacy,
+
+Number of
+
+awareness, and orientation Communication Prime Minister
+
+awareness, and
+
+programs
+
+programs through federal
+
+and Council of
+
+orientation
+
+and provincial government Information
+
+Ministers,
+
+programs
+
+and local levels.
+
+Technology,
+
+Ministry of
+
+conducted
+
+provincial
+
+Federal Affairs
+
+governments
+
+and General
+
+and local
+
+Administration,
+
+Centre in Nepal’s High
+
+Communication Board Nepal,
+
+Mountainous and
+
+s and
+
+Nepal
+
+Himalayan regions
+
+Information
+
+Telecommunica
+
+utilizing green
+
+Technology
+
+tions Authority,
+
+Infrastructure.
+
+Continuous
+
+Nepal
+Electricity
+Authority
+
+13
+
+Conduct AI literacy,
+
+Ministry of
+
+s and
+
+Office of the
+
+31
+
+Continuous
+
+levels, National AI Regulation
+
+14
+
+Conduct skill-based
+
+AI Centre
+
+Council
+
+Ministry of
+
+Ministry of
+
+Continuous
+
+Skill-based
+
+Number of
+
+training, capacity-building, Communication Education,
+
+training and
+
+programs
+
+and awareness programs to s and
+
+Science and
+
+awareness
+
+ensure equal access and
+
+Information
+
+Technology,
+
+programs shall
+
+participation of children,
+
+Technology,
+
+Ministry of
+
+have been
+
+senior citizens, minorities, provincial
+
+Women,
+
+conducted to
+
+persons with disabilities,
+
+governments
+
+Children and
+
+ensure equal
+
+and other marginalized
+
+and local
+
+Senior Citizens,
+
+access and
+
+communities in AI
+
+levels, National E-Governance
+
+participation in
+
+development and use.
+
+AI Centre
+
+the
+
+Board
+
+development
+and use of AI
+15
+
+Conduct skill-based
+
+AI Excellence
+
+Ministry of
+
+training programs for
+
+Centre, training Communication
+
+policymakers, employees,
+
+Centres,
+
+s and
+
+32
+
+Continuous
+
+Skill-based AI
+
+Number of
+
+training
+
+programs
+
+and professionals in public educational
+
+Information
+
+programs
+
+and private sectors.
+
+institutions,
+
+Technology,
+
+conducted
+
+National AI
+
+Ministry of
+
+Centre
+
+Education,
+Science and
+Technology,
+provincial
+government and
+local levels, EGovernance
+Board
+
+16
+
+Include AI related subjects Ministry of
+
+Ministry of
+
+in curriculum of schools,
+
+Education,
+
+universities, and other
+educational institutions.
+
+AI subjects
+
+Number of
+
+Communication
+
+included in
+
+curriculum
+
+Science and
+
+s and
+
+educational
+
+Technology,
+
+Information
+
+curriculum
+
+universities,
+
+Technology,
+
+provincial
+
+National AI
+Centre
+
+33
+
+Continuous
+
+governments
+and local levels
+17
+
+Run AI related academic
+
+Ministry of
+
+Ministry of
+
+programs in higher
+
+Education,
+
+education to develop
+skilled human resources.
+
+Continuous
+
+Skilled human
+
+Number of
+
+Communication
+
+resources
+
+skilled human
+
+Science and
+
+s and
+
+developed
+
+resources in AI
+
+Technology
+
+Information
+
+Certification
+
+Number of
+certifications
+
+Technology,
+National AI
+Centre
+18
+
+Conduct certification
+
+Ministry of
+
+Ministry of
+
+programs to develop
+
+Education,
+
+Communication
+
+programs
+
+professional human
+
+Science and
+
+s and
+
+conducted
+
+resources required for AI.
+
+Technology,
+
+Information
+
+provincial
+
+Technology, E-
+
+governments
+
+Governance
+Board, National
+AI Centre
+
+34
+
+Continuous
+
+19
+
+Conduct reskilling
+
+Ministry of
+
+Ministry of
+
+programs at federal,
+
+Education,
+
+Continuous
+
+Reskilling
+
+Number of
+
+Communication
+
+programs
+
+programs
+
+provincial, and local levels Science and
+
+s and
+
+conducted in
+
+to mitigate the impacts of
+
+Technology,
+
+Information
+
+federal,
+
+potential job reductions
+
+provincial
+
+Technology,
+
+provincial and
+
+caused by AI.
+
+governments
+
+Ministry of
+
+local levels
+
+and local
+
+Labor,
+
+levels, National Employment
+AI Centre
+
+and Social
+Security,
+Ministry of
+Industry,
+Commerce and
+Supplies
+
+20
+
+Conduct upskilling
+
+Ministry of
+
+Ministry of
+
+programs to enhance AI-
+
+Communication Education,
+
+related skills for human
+
+s and
+
+Science and
+
+resources working in the
+
+Information
+
+Technology,
+35
+
+Continuous
+
+AI related
+
+Number of
+
+upskilling
+
+programs
+
+information technology
+
+Technology,
+
+Ministry of
+
+programs
+
+sector.
+
+provincial
+
+Labor,
+
+conducted
+
+governments,
+
+Employment
+
+local levels,
+
+and Social
+
+National AI
+
+Security,
+
+Centre
+
+Ministry of
+Industry,
+Commerce and
+Supplies
+
+21
+
+Establish an AI Incubation Ministry of
+
+Ministry of
+
+Hub to encourage and
+
+Industry,
+
+facilitate startups and
+innovative enterprises.
+
+AI Incubation
+
+Number of AI
+
+Communication
+
+Hub
+
+Incubation
+
+Commerce and
+
+s and
+
+established
+
+Hubs
+
+Supplies,
+
+Information
+
+provincial
+
+Technology,
+
+governments
+
+National AI
+Centre
+
+36
+
+Continuous
+
+22
+
+Provide scholarships and
+
+Ministry of
+
+National AI
+
+internships to university
+
+Education,
+
+students to enhance
+
+Science and
+
+practical knowledge of AI. Technology,
+
+Continuous
+
+Provisions
+
+Number of
+
+Centre, AI
+
+made for
+
+scholarships
+
+Excellence
+
+scholarships
+
+and internships
+
+Centre
+
+and internships
+
+Ministry of
+Communication
+s and
+Information
+Technology,
+provincial
+governments
+and local levels
+23
+
+Commercialize and
+
+Ministry of
+
+modernize agricultural
+
+Ministry of
+
+Agricultural
+
+Number of
+
+Agriculture and Communication
+
+sector
+
+agriculture
+
+sector by conducting
+
+Livestock
+
+s and
+
+commercialize
+
+businesses
+
+programs using AI.
+
+Development
+
+Information
+
+d and
+
+operating by
+
+Technology,
+
+modernized
+
+Ministry of
+37
+
+Continuous
+
+Industry,
+
+using
+
+Commerce and
+
+technology
+
+Supplies, AI
+Excellence
+Centre,
+National AI
+Centre
+24
+
+Reduce learning inequality Ministry of
+
+Ministry of
+
+through the application of
+
+Education,
+
+natural language
+processing (NLP),
+
+Learning
+
+Number of
+
+Communication
+
+equality
+
+programs
+
+Science and
+
+s and
+
+reduced
+
+Technology,
+
+Information
+
+personalized learning, and provincial
+
+Technology, AI
+
+adaptive learning.
+
+Excellence
+
+governments
+
+and local levels Centre,
+National AI
+Centre
+
+38
+
+Continuous
+
+25
+
+Enhance the accessibility
+
+Ministry of
+
+Ministry of
+
+and quality of healthcare
+
+Health and
+
+services through AI
+
+Access and
+
+Number of
+
+Communication
+
+quality of
+
+programs
+
+Population,
+
+s and
+
+health service
+
+applications in areas like
+
+provincial
+
+Information
+
+improved
+
+diagnostic imaging, early
+
+governments
+
+Technology, E-
+
+disease detection, and
+
+and local levels Governance
+
+genomic analysis.
+
+Continuous
+
+Board, AI
+Regulation
+Council, AI
+Excellence
+Centre,
+National AI
+Centre
+
+26
+
+Increase the usage of AI-
+
+Ministry of
+
+Ministry of
+
+Continuous
+
+Increased
+
+Number of
+
+based technologies such as Energy, Water
+
+Communication
+
+usage of
+
+programs/proje
+
+smart grids, smart
+
+Resources and
+
+s and
+
+technologies
+
+cts
+
+switching, and smart
+
+Irrigation,
+
+Information
+
+like smart grid,
+
+meters in energy
+
+Nepal
+
+Technology, AI
+
+smart
+
+39
+
+production, transmission,
+
+Electricity
+
+Excellence
+
+switching,
+
+and distribution.
+
+Authority
+
+Centre,
+
+smart meter
+
+National AI
+
+etc.
+
+Centre, Nepal
+Telecommunica
+tions Authority
+27
+
+Improve road safety and
+
+Ministry of
+
+Ministry of
+
+reduce cost and time
+
+Physical
+
+through AI usage in areas
+
+Improved road
+
+Number of
+
+Communication
+
+safety through
+
+programs/proje
+
+Infrastructure
+
+s and
+
+AI usage by
+
+cts
+
+like traffic management,
+
+and Transport,
+
+Information
+
+reducing cost
+
+parking management,
+
+Ministry of
+
+Technology,
+
+and time
+
+traffic surveillance, public Home Affairs,
+
+provincial and
+
+transport, and logistics.
+
+provincial
+
+local levels, AI
+
+governments
+
+Excellence
+Centre,
+National AI
+Centre
+
+40
+
+Continuous
+
+28
+
+Promote Nepal’s tourism
+
+Ministry of
+
+Ministry of
+
+through AI-based
+
+Culture,
+
+destination selection,
+
+Continuous
+
+Tourism of
+
+Number of AI-
+
+Communication
+
+Nepal
+
+based tourism
+
+Tourism and
+
+s and
+
+promoted
+
+businesses
+
+virtual tour guides, 3D
+
+Civil Aviation,
+
+Information
+
+modeling and enhanced
+
+Ministry of
+
+Technology,
+
+tourist safety.
+
+Home Affairs,
+
+provincial and
+
+Nepal Tourism
+
+local levels,
+
+Board
+
+National AI
+
+Enhanced
+
+Number of
+
+Centre
+29
+
+Enhance efficiency,
+
+Office of the
+
+Ministry of
+
+productivity and
+
+Prime Minister
+
+Communication
+
+efficiency,
+
+banks and
+
+effectiveness of financial
+
+and Council of
+
+s and
+
+productivity
+
+financial
+
+sector using AI.
+
+Ministers,
+
+Information
+
+and
+
+institutions
+
+Ministry of
+
+Technology, AI
+
+effectiveness
+
+using AI
+
+Finance, Nepal
+
+Excellence
+
+of the financial
+
+Rastra Bank
+
+Centre,
+
+sector
+
+41
+
+Continuous
+
+National AI
+Centre
+30
+
+Improve production,
+
+Ministry of
+
+Ministry of
+
+Continuous
+
+Improved
+
+Number of
+
+productivity, and quality in Industry,
+
+Communication
+
+production,
+
+industries and
+
+the industrial sector
+
+Commerce and
+
+s and
+
+productivity,
+
+businesses
+
+through modern
+
+Supplies,
+
+Information
+
+and quality in
+
+using AI
+
+technologies like AI
+
+umbrella
+
+Technology, E-
+
+the industrial
+
+automation, automated
+
+organizations
+
+Governance
+
+sector
+
+systems and Industry 4.0.
+
+related to
+
+Board, National
+
+industry and
+
+AI Centre, AI
+
+commerce
+
+Excellence
+Centre
+
+31
+
+Maximize AI use in
+
+Ministry of
+
+Ministry of
+
+environmental and natural
+
+Forests and
+
+resource conservation,
+hydrological and
+
+Maximum use
+
+Status/number
+
+Communication
+
+of AI in
+
+of AI use in
+
+Environment,
+
+s and
+
+relevant sectors relevant sectors
+
+Ministry of
+
+Information
+
+meteorological forecasting, Home Affairs,
+
+Technology, AI
+
+42
+
+Continuous
+
+management of disasters
+
+Department of
+
+Excellence
+
+like earthquakes, floods,
+
+Hydrology and
+
+Centre,
+
+landslides, wildfires etc.,
+
+Meteorology,
+
+National AI
+
+and control of pollution.
+
+provincial and
+
+Centre
+
+local levels
+32
+
+Prepare a list of priority AI National
+
+Ministry of
+
+projects beneficial for both Planning
+
+Finance,
+
+AI projects
+
+projects with
+
+government and private
+
+Commission,
+
+Ministry of
+
+prepared;
+
+investment;
+
+sectors and attract
+
+Ministry of
+
+Communication
+
+domestic and
+
+Number of
+
+domestic and foreign
+
+Industry,
+
+s and
+
+foreign
+
+projects
+
+investment into priority AI Commerce and
+
+Information
+
+investment
+
+operating
+
+projects through
+
+Technology, E-
+
+attracted via
+
+through
+
+government, private sector, sectoral
+
+Governance
+
+public-private
+
+domestic and
+
+and public-private
+
+ministries,
+
+Board
+
+partnership
+
+foreign
+
+partnership (PPP) models.
+
+Investment
+
+(PPP)
+
+investment
+
+Supplies,
+
+Board Nepal
+
+Continuous
+
+a list of priority Number of
+
+through publicprivate
+partnership
+
+43
+
+33
+
+Provide monetary and non- Ministry of
+
+Ministry of
+
+monetary benefits and
+
+Industry,
+
+incentives to startups to
+
+Continuous
+
+Monetary and
+
+Number of
+
+Communication
+
+non-monetary
+
+businesses
+
+Commerce and
+
+s and
+
+benefits and
+
+receiving
+
+foster innovation and
+
+Supplies,
+
+Information
+
+incentives
+
+monetary and
+
+entrepreneurship.
+
+Ministry of
+
+Technology,
+
+provided
+
+non-monetary
+
+Finance,
+
+National AI
+
+different
+
+Centre
+
+incentives
+
+industry related
+organizations
+34
+
+Prioritize domestic
+
+Ministry of
+
+industries and businesses
+
+Office of the
+
+Domestic
+
+Number of AI-
+
+Communication Prime Minister
+
+industry
+
+related
+
+to ensure data ownership
+
+s and
+
+and Council of
+
+prioritized;
+
+industries;
+
+and self-reliance and
+
+Information
+
+Ministers, E-
+
+financial
+
+Number of AI
+
+promote AI-related
+
+Technology,
+
+Governance
+
+instruments
+
+startups
+
+startups using financial
+
+Ministry of
+
+Board, AI
+
+such as venture promoted via
+
+tools such as venture
+
+Industry,
+
+Excellence
+
+capital and
+
+financial
+
+capital and crowdfunding.
+
+Commerce and
+
+Centre
+
+crowdfunding
+
+instruments
+
+Supplies,
+
+Continuous
+
+used to
+44
+
+Ministry of
+
+promote AI
+
+Finance,
+
+startups
+
+National AI
+Centre
+35
+
+Arrange seed capital in
+
+Ministry of
+
+Ministry of
+
+collaboration with private
+
+Industry,
+
+Communication
+
+and public institutions to
+
+Commerce and
+
+s and
+
+receiving seed
+
+promote AI
+
+Supplies,
+
+Information
+
+capital
+
+entrepreneurship.
+
+Ministry of
+
+Technology,
+
+Finance
+
+National AI
+Centre,
+umbrella
+organizations
+related to
+industry and
+commerce
+
+45
+
+Continuous
+
+Seed capital
+
+Number of
+
+arranged
+
+businesses
+
+36
+
+Arrange joint investment
+
+Ministry of
+
+Ministry of
+
+from government and
+
+Industry,
+
+private sectors to
+
+Continuous
+
+Joint
+
+Number of
+
+Finance,
+
+investment of
+
+projects
+
+Commerce and
+
+Ministry of
+
+government
+
+implemented
+
+implement large- scale AI
+
+Supplies,
+
+Communication
+
+and private
+
+through joint
+
+projects.
+
+Investment
+
+s and
+
+sector arranged
+
+investment
+
+Board Nepal
+
+Information
+
+for large scale
+
+Technology,
+
+AI projects
+
+National AI
+Centre
+37
+
+Facilitate the international
+
+Ministry of
+
+Ministry of
+
+market expansion of
+
+Industry,
+
+Nepali AI products
+
+Facilitation
+
+Number of
+
+Communication
+
+done for
+
+Nepali AI
+
+Commerce and
+
+s and
+
+international
+
+products and
+
+through diplomatic
+
+Supplies,
+
+Information
+
+market
+
+services in
+
+channels.
+
+Ministry of
+
+Technology,
+
+expansion of
+
+international
+
+Nepali AI
+
+markets
+
+Foreign Affairs National AI
+Centre
+
+Continuous
+
+products
+
+46
+
+38
+
+Leverage the AI related
+
+Ministry of
+
+knowledge, skills, and
+capital of the Nepali
+
+Ministry of
+
+Continuous
+
+Maximum
+
+Number of
+
+Communication Finance,
+
+utilization of
+
+collaborations
+
+s and
+
+Ministry of
+
+AI knowledge,
+
+with Nepali
+
+diaspora and Non-Resident Information
+
+Education,
+
+skills, and
+
+diaspora and
+
+Nepali (NRN).
+
+Technology,
+
+Science and
+
+capital in
+
+Non-Resident
+
+Ministry of
+
+Technology,
+
+Nepal
+
+Nepali (NRN)
+
+Maximum use
+
+Number of
+
+of AI in
+
+public services
+using AI
+
+Foreign Affairs, Ministry of
+National AI
+
+Industry,
+
+Centre
+
+Commerce and
+Supplies
+
+39
+
+Maximize AI usage at
+
+Ministry of
+
+Office of the
+
+federal, provincial and
+
+Communication Prime Minister
+
+Continuous
+
+local levels to make public s and
+
+and Council of
+
+federal,
+
+service delivery efficient,
+
+Information
+
+Ministers,
+
+provincial and
+
+cost-effective, and
+
+Technology,
+
+Ministry of
+
+local levels
+
+automated, thereby
+
+sectoral
+
+Federal Affairs
+
+ministries, E-
+
+and General
+
+Governance
+
+Administration,
+47
+
+improving service quality
+
+Board,
+
+National AI
+
+and citizen satisfaction.
+
+provincial and
+
+Centre
+
+local levels
+40
+
+Use AI to enhance access
+
+Ministry of
+
+Office of the
+
+to public services for
+
+Women,
+
+women, children, senior
+
+Children and
+
+citizens, marginalized
+
+Continuous
+
+AI used to
+
+Number of
+
+Prime Minister
+
+improve access
+
+public services
+
+and Council of
+
+for target
+
+using AI for
+
+Senior Citizens, Ministers,
+
+groups in
+
+increased
+
+communities, minorities,
+
+provincial and
+
+Ministry of
+
+public service
+
+access
+
+and persons with
+
+local levels,
+
+Communication
+
+system
+
+disabilities.
+
+National AI
+
+s and
+
+Centre
+
+Information
+Technology
+
+41
+
+Expand AI usage in citizen Ministry of
+
+Ministry of
+
+security, crime
+
+Home Affairs,
+
+investigation and
+
+Increased use
+
+Number of AI-
+
+Communication
+
+of AI in areas
+
+based systems
+
+National
+
+s and
+
+like citizen
+
+surveillance, and
+
+Disaster Risk
+
+Information
+
+security, crime
+
+emergency response.
+
+Reduction and
+
+Technology,
+
+investigation,
+
+48
+
+Continuous
+
+Management
+
+National AI
+
+surveillance,
+
+Authority,
+
+Centre
+
+and emergency
+
+provincial and
+
+response
+
+local levels
+42
+
+Maximize AI usage for the Ministry of
+
+Office of the
+
+Continuous
+
+Maximum use
+
+Number of
+programs
+
+effective implementation
+
+Communication Prime Minister
+
+of AI shall
+
+of the Digital Nepal
+
+s and
+
+and Council of
+
+have been
+
+Framework.
+
+Information
+
+Ministers,
+
+made in
+
+Technology,
+
+Ministry of
+
+implementation
+
+sectoral
+
+Federal Affairs
+
+of Digital
+
+ministries,
+
+and General
+
+Nepal
+
+National AI
+
+Administration,
+
+Framework
+
+Centre
+
+E-Governance
+Board
+
+43
+
+Apply AI to enhance the
+
+Ministry of
+
+effectiveness of services
+
+Office of the
+
+Improved
+
+Number of
+
+Communication Prime Minister
+
+effectiveness
+
+systems/service
+
+s and
+
+of services to
+
+and Council of
+
+49
+
+Continuous
+
+delivered through the
+
+Information
+
+Ministers,
+
+be provided
+
+s linked to
+
+Nagarik App.
+
+Technology,
+
+National AI
+
+through
+
+nagarik app
+
+Department of
+
+Centre
+
+nagarik app
+
+Information
+Technology
+44
+
+Prepare and implement an
+
+Ministry of
+
+Office of the
+
+AI governance
+
+AI governance
+
+AI governance framework Communication Prime Minister
+
+framework
+
+framework
+
+to classify AI systems
+
+s and
+
+and Council of
+
+prepared and
+
+prepared
+
+based on risk and mitigate
+
+Information
+
+Ministers,
+
+implemented
+
+risks accordingly.
+
+Technology, AI Ministry of
+Regulation
+
+Finance,
+
+Council,
+
+sectoral
+
+National AI
+
+ministries
+
+Continuous
+
+Centre
+45
+
+Ensure classification of
+
+Ministry of
+
+data used in AI, sectoral
+data collection, dataset
+
+Sectoral
+
+Continuous
+
+Dataset
+
+Number of
+
+Communication ministries, E-
+
+creation,
+
+sectoral
+
+s and
+
+storage, and
+
+datasets
+
+50
+
+creation, storage, and
+
+Information
+
+secure and easy access and Technology,
+establish an AI-focused
+
+Governance
+
+simple and
+
+available for
+
+Board
+
+secure access
+
+AI research,
+
+ensured
+
+development,
+
+sectoral
+
+open data portal to provide ministries, AI
+quality datasets in sectors
+
+Regulation
+
+such as agriculture,
+
+Council,
+
+and use
+
+education, health, industry, National AI
+and tourism, thereby
+
+Centre
+
+promoting development
+and innovation.
+46
+
+Promote Open Data
+
+Ministry of
+
+Exchange and
+interoperability.
+
+Office of the
+
+Open Data
+
+Number of
+
+Communication Prime Minister
+
+Exchange and
+
+services linked
+
+s and
+
+and Council of
+
+interoperability to data
+
+Information
+
+Ministers, E-
+
+promoted
+
+Technology,
+
+Governance
+
+sectoral
+
+Board
+
+ministries,
+
+51
+
+Continuous
+
+exchange
+platforms
+
+National AI
+Centre
+47
+
+Maintain access and
+
+Ministry of
+
+control of relevant
+
+Access and
+
+Operation of
+
+Communication Communication
+
+control of
+
+systems
+
+authorities over sensitive
+
+s and
+
+s and
+
+relevant
+
+data required for AI
+
+Information
+
+Information
+
+authorities over
+
+research and development
+
+Technology,
+
+Technology,
+
+sensitive data
+
+and ensure necessary
+
+sectoral
+
+sectoral
+
+maintained;
+
+measures for data security
+
+ministries,
+
+ministries, E-
+
+necessary
+
+and privacy in AI systems. National AI
+
+Governance
+
+measures for
+
+Board, AI
+
+security and
+
+Regulation
+
+confidentiality
+
+Council,
+
+ensured
+
+Centre
+
+Ministry of
+
+Continuous
+
+National AI
+Centre
+48
+
+Coordinate and collaborate Ministry of
+with AI stakeholders to
+
+Sectoral
+
+Continuous
+
+Communication ministries, E-
+
+52
+
+Coordination
+
+Number of
+
+and
+
+programs
+
+protect trademarks,
+
+s and
+
+Governance
+
+collaboration
+
+patents, and intellectual
+
+Information
+
+Board, National
+
+with
+
+property during AI use.
+
+Technology,
+
+AI Centre
+
+stakeholders of
+
+Ministry of
+
+AI sector
+
+Industry,
+Commerce and
+Supplies,
+National AI
+Centre
+49
+
+Adopt preventive and
+
+Ministry of
+
+control measures to
+mitigate negative impacts
+
+Ministry of
+
+Continuous
+
+Measures shall
+
+Number of
+
+Communication Home Affairs
+
+have been
+
+technologies/fr
+
+s and
+
+adopted to
+
+ameworks
+
+caused by misinformation, Information
+
+mitigate
+
+installed for
+
+deepfakes, and personal
+
+Technology,
+
+misinformation control of
+
+biases through AI.
+
+National AI
+
+, deepfakes,
+
+Centre
+
+and personal
+biases
+
+53
+
+misuse
+
+50
+
+Emphasize the use of local Ministry of
+
+Provincial and
+
+Continuous
+
+Local
+
+Number of
+
+languages used
+
+local languages
+
+languages in AI system
+
+Communication local levels,
+
+development.
+
+s and
+
+National AI
+
+integrated into
+
+Information
+
+Centre
+
+AI systems
+
+Technology,
+Language
+Commission
+51
+
+Conduct various programs Ministry of
+and projects in
+
+Ministry of
+
+Communication Foreign Affairs,
+
+Continuous
+
+Programs/proje Number of
+cts conducted
+
+collaboration with national s and
+
+Ministry of
+
+in coordination
+
+and international
+
+Information
+
+Education,
+
+with national
+
+organizations related to AI Technology,
+
+Science and
+
+and
+
+and operate AI-related
+
+National AI
+
+Technology,
+
+international
+
+studies, research, and
+
+Centre, AI
+
+provincial and
+
+AI related
+
+development activities in
+
+Regulation
+
+local levels, E-
+
+organizations;
+
+partnership with
+
+Council
+
+Governance
+
+study, research
+
+Board
+
+and
+
+universities, educational
+institutions, and national
+
+development
+54
+
+programs
+
+52
+
+and international
+
+related to AI
+
+organizations.
+
+carried out
+
+Collaborate and engage
+
+Ministry of
+
+with national, regional,
+
+Ministry of
+
+Continuous
+
+Collaboration
+
+Number of
+
+Communication Foreign Affairs,
+
+done and
+
+programs
+
+and international
+
+s and
+
+provincial and
+
+participation
+
+organizations working in
+
+Information
+
+local levels
+
+and affiliation
+
+AI to mitigate risks
+
+Technology, AI
+
+made with
+
+arising from AI usage.
+
+Regulation
+
+national,
+
+Council,
+
+regional, and
+
+National AI
+
+international
+
+Centre
+
+organizations
+working in the
+field of AI
+
+53
+
+Work on data availability
+
+Ministry of
+
+from international service
+providers.
+
+Ministry of
+
+Data available
+
+Number of
+
+Communication Foreign Affairs,
+
+from
+
+programs
+
+s and
+
+international
+
+E-Governance
+
+Information
+
+55
+
+Continuous
+
+Technology, AI Board, National
+
+service
+
+Regulation
+
+providers
+
+AI Centre
+
+Council
+54
+
+Collaborate for sharing
+
+Ministry of
+
+and exchange of AI
+
+Ministry of
+
+Collaboration
+
+Number of
+
+Communication Foreign Affairs,
+
+done for share
+
+programs
+
+technology development,
+
+s and
+
+and exchange
+
+expansion, and usage at
+
+Information
+
+at national and
+
+national and international
+
+Technology,
+
+international
+
+levels.
+
+National AI
+
+level
+
+Nepali diaspora
+
+Centre
+
+56
+
+Continuous
+
+
