@@ -1,5 +1,7 @@
 # Measuring the Decoupling — data and code for the Implementation-Gap Index
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21230539.svg)](https://doi.org/10.5281/zenodo.21230539)
+
 Reproducibility package for the paper *The Implementation-Gap Index: Measuring the
 Decoupling Between AI-Governance Ambition and Enforcement Capacity* (Shoumya Chowdhury,
 University of Melbourne).
@@ -61,7 +63,7 @@ documents are official government publications, included for reproducibility. Co
 referenced in the paper are from the Constitute Project and official gazettes.
 
 ## Citation
-See `CITATION.cff`. Archived on Zenodo (DOI added on release).
+See `CITATION.cff`. Archived on Zenodo: https://doi.org/10.5281/zenodo.21230539
 
 ## License
 Code and derived data: MIT (see `LICENSE`). Policy documents remain the copyright of their
